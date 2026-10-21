@@ -3,7 +3,7 @@
 *******************  CANADIAN ASTRONOMY DATA CENTRE  *******************
 **************  CENTRE CANADIEN DE DONNÉES ASTRONOMIQUES  **************
 *
-*  (c) 2018.                            (c) 2018.
+*  (c) 2026.                            (c) 2026.
 *  Government of Canada                 Gouvernement du Canada
 *  National Research Council            Conseil national de recherches
 *  Ottawa, Canada, K1A 0R6              Ottawa, Canada, K1A 0R6
@@ -71,13 +71,13 @@ package ca.nrc.cadc.rest;
 
 import ca.nrc.cadc.date.DateUtil;
 import ca.nrc.cadc.net.DigestUtil;
+import jakarta.servlet.http.HttpServletResponse;
 import java.io.FilterOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.net.URI;
 import java.text.DateFormat;
 import java.util.Date;
-import javax.servlet.http.HttpServletResponse;
 import org.apache.log4j.Logger;
 
 /**
